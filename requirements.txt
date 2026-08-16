@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+scipy
+torch
+thop
+jupyter
+notebook
+segyio
+obspy

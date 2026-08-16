@@ -1,0 +1,51 @@
+{
+  "stage": 4,
+  "experiment_id": 4,
+  "config": {
+    "model": [
+      "MSDAF_dropout_model"
+    ],
+    "batch_size": 5,
+    "dx": 10,
+    "sampling_interval": 0.004,
+    "loss_tactic": "Huber_SSIM_Hybrid",
+    "initial_lr": 0.005,
+    "huber_ssim_alpha": 0.1,
+    "ssim_kernel_size": 9,
+    "ssim_K1": 0.1,
+    "ssim_K2": 0.06,
+    "encode_dropout_rate": 0.05,
+    "decode_dropout_rate": 0.1,
+    "best_lr": 0.005,
+    "module_ablation_flags": {
+      "use_downsample": false,
+      "use_upsample": false,
+      "use_cbam": false,
+      "use_multiscale": true,
+      "use_soft_threshold": false
+    },
+    "module_ablation_step": 4,
+    "module_ablation_step_name": "在各层后添加MultiScaleConv"
+  },
+  "metrics": {
+    "avg_snr": 16.915239452883338,
+    "avg_prediction_time": 0.005120673179626465,
+    "training_time": 25903.243445634842,
+    "model_stats": {
+      "params": 17140417,
+      "flops": 56359288832.0,
+      "params_readable": "17.14M",
+      "flops_readable": "56.36G",
+      "memory": 2.6558098793029785,
+      "memory_readable": "2.66GB",
+      "train_gpu_memory_gb": 2.6558098793029785,
+      "train_gpu_memory_mb": 2719.54931640625,
+      "inference_gpu_memory_gb": 2.195516586303711,
+      "inference_gpu_memory_mb": 2248.208984375,
+      "trainable_params": 17140417
+    }
+  },
+  "checkpoint_time": "2026-04-29T02:58:46.46525",
+  "checkpoint_name": "stage_4_exp_4_checkpoint",
+  "model_hash": "98b310c93db91f963d1fbd5be4d4bfd4"
+}
