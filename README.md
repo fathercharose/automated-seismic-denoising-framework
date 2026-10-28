@@ -1,6 +1,6 @@
-# Automated Seismic Denoising Framework
+# Automated Seismic Denoising Workflow
 
-This repository contains the public research code for an automated deep learning framework for the joint attenuation of random noise and erratic noise in seismic data. The repository is organized for manuscript support and reviewer-friendly reproducibility, with both notebook-based and command-line prediction entry points, the final published MUnet checkpoint, and the core AutoML training components.
+This repository contains the public research code for an automated deep learning workflow for the joint attenuation of random noise and erratic noise in seismic data. The repository is organized for manuscript support and reviewer-friendly reproducibility, with both notebook-based and command-line prediction entry points, the final published MUnet checkpoint, and the core AutoML training components.
 
 ## Repository Structure
 
